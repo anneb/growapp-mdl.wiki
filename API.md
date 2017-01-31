@@ -2,6 +2,8 @@
 
 This API description documents only the publicly accessible functions. Many functions such as for uploading, updating or editing require a device id or user credentials. For these (private) functions, please refer to file photoserver.js.
 
+***
+
 **Request:** /getphotos
 
 **Request Type:** http GET
@@ -19,6 +21,9 @@ width: width of the photo in pixels
 height: height of the photo in pixels
 
 **example:** https://phenology.geodan.nl/photoserver/getphotos
+
+***
+
 
 **Request:** /uploads/filename
 
