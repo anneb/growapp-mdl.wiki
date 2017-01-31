@@ -17,7 +17,8 @@ accuracy: a measure for the accuracy of the photo location, smaller is better
 time: date and time when the photo was added to the server
 width: width of the photo in pixels
 height: height of the photo in pixels
-example: https://phenology.geodan.nl/photoserver/getphotos
+
+**example:** https://phenology.geodan.nl/photoserver/getphotos
 
 **Request:** /uploads/filename
 
