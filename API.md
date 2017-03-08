@@ -47,7 +47,7 @@ http GET
 Returns a photo or animation indicated by 'filename'. Filenames can be obtained by a request to /getphotos. If the filename extension is '.gif', the resulting image will be an animation of all photos taken at the same location. If the '.gif' extension is replaced by '.jpg', the first static photo is returned.
 
 ###example###
-https://phenology.geodan.nl/uploads/fd55236bc1d9f8ab13d53204fa908dd4.gif
+https://phenology.geodan.nl/uploads/fd55236bc1d9f8ab13d53204fa908dd4.gif  
 See also /uploads/[small/medium]/filename
 
 ***
@@ -62,7 +62,7 @@ Returns a small (shortest side 200 pixels) or medium (shortest side 640 pixels) 
 
 ###example###
 https://phenology.geodan.nl/uploads/small/fd55236bc1d9f8ab13d53204fa908dd4.jpg
-https://phenology.geodan.nl/uploads/medium/fd55236bc1d9f8ab13d53204fa908dd4.jpg
+https://phenology.geodan.nl/uploads/medium/fd55236bc1d9f8ab13d53204fa908dd4.jpg  
 See also /uploads/filename for full resolution photos
 
 
