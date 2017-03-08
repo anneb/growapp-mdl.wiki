@@ -48,3 +48,21 @@ Returns a photo or animation indicated by 'filename'. Filenames can be obtained 
 
 ###example###
 https://phenology.geodan.nl/uploads/fd55236bc1d9f8ab13d53204fa908dd4.gif
+See also /uploads/medium/filename and /uploads/small/filename
+
+***
+##/uploads/[small|medium]/filename##
+HTTP Request
+
+###Request Type###
+http GET
+
+###Response###
+Returns a small (shortest side 200 pixels) or medium (shortest side 640 pixels) photo indicated by 'filename'. Filenames can be obtained by a request to /getphotos. 
+
+###example###
+https://phenology.geodan.nl/uploads/small/fd55236bc1d9f8ab13d53204fa908dd4.jpg
+https://phenology.geodan.nl/uploads/medium/fd55236bc1d9f8ab13d53204fa908dd4.jpg
+See also /uploads/filename for full resolution photos
+
+
