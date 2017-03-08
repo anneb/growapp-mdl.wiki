@@ -13,12 +13,15 @@ This API description documents only the publicly accessible functions. Many func
 Every photo has the following attributes:
 
 Point coordinate (longitude, latitude, WGS84), of the camera location where the photo was taken
-id: unique numeric id of the photo
-filename: the filename including extension of the photo. When the file extension is 'gif', the file an animation built from multiple photo's at the same location. The original static photo can be obtained by replacing the '.gif' extension with '.jpg'
-accuracy: a measure for the accuracy of the photo location, smaller is better
-time: date and time when the photo was added to the server
-width: width of the photo in pixels
-height: height of the photo in pixels
+**id**: unique numeric id of the photo  
+**filename**: the filename including extension of the photo. When the file extension is 'gif', the file an animation built from multiple photo's at the same location. The original static photo can be obtained by replacing the '.gif' extension with '.jpg'  
+**isroot**: boolean, if true, the picture is the first picture of a picture animation set  
+**accuracy**: a measure for the accuracy of the photo location, smaller is better  
+**time**: date and time when the photo was added to the server  
+**width**: width of the full resolution photo in pixels  
+**height**: height of the full resolution photo in pixels  
+**description**: text, user defined description for the photo  
+**tags**: array of key value pairs. keys can be numeric. Keys and their purpose are defined on the server, see /taglist
 
 **example:** https://phenology.geodan.nl/photoserver/getphotos
 
