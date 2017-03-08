@@ -19,7 +19,7 @@ Returns a JSON list of public viewable photos on the server formatted as GeoJSON
 
 Every photo has the following attributes:
 
-Point coordinate (longitude, latitude, WGS84), of the camera location where the photo was taken
+Point coordinate (longitude, latitude, WGS84), of the camera location where the photo was taken  
 **id**: unique numeric id of the photo  
 **filename**: the filename including extension of the photo. When the file extension is 'gif', the file an animation built from multiple photo's at the same location. The original static photo can be obtained by replacing the '.gif' extension with '.jpg'  
 **isroot**: boolean, if true, the picture is the first picture of a picture animation set  
@@ -65,4 +65,36 @@ https://phenology.geodan.nl/uploads/small/fd55236bc1d9f8ab13d53204fa908dd4.jpg
 https://phenology.geodan.nl/uploads/medium/fd55236bc1d9f8ab13d53204fa908dd4.jpg  
 See also /uploads/filename for full resolution photos
 
+
+##/getphotoset##
+HTTP request
+
+###Request Type###
+http POST
+
+###Query Parameters:###
+**photoid** (required)  
+id of a photo for which to retrieve the associated set of photos that together form the photo animation
+
+###Response###
+JSON array (not GeoJSON!) of photos that together form the photo animation. The array is sorted by time, the first photo in the array is identical to the original photo. This array does not contain the photo locations. 
+
+Every array member has the following attributes:  
+**id**: unique numeric id of the photo  
+**filename**: the filename including extension of the photo. When the file extension is 'gif', the file an animation built from multiple photo's at the same location. The original static photo can be obtained by replacing the '.gif' extension with '.jpg'  
+**accuracy**: a measure for the accuracy of the photo location, smaller is better  
+**time**: date and time when the photo was added to the server  
+**width**: width of the full resolution photo in pixels  
+**height**: height of the full resolution photo in pixels  
+**description**: text, user defined description for the photo  
+**tags**: array of key value pairs. keys can be numeric. Keys and their purpose are defined on the server, see /taglist
+
+###examples###
+Get photoset for photo, POST photoid=192 to https://phenology.geodan.nl/photoserver/getphotoset  
+response:
+[{"id":191,"accuracy":5,"filename":"fd55236bc1d9f8ab13d53204fa908dd4.jpg","time":"2016-07-25T07:20:20.864Z","width":1080,"height":1920,"description":null,"tags":[]},  
+{"id":192,"accuracy":3,"filename":"8f679de20353db0dc7837296e82c0cd2.jpg","time":"2016-07-25T07:21:38.089Z","width":1080,"height":1920,"description":null,"tags":[]},  
+{"id":193,"accuracy":4,"filename":"858dda538b00bda8284cb6c57e2b03d5.jpg","time":"2016-07-25T07:22:01.550Z","width":1080,"height":1920,"description":null,"tags":[]},  
+{"id":194,"accuracy":3,"filename":"afa8faafacb73ddb9197c0ee70aac7ec.jpg","time":"2016-07-25T17:00:26.451Z","width":1080,"height":1920,"description":null,"tags":[]}, 
+{"id":195,"accuracy":3,"filename":"d9671440de0597e038a2c36dac3d0f6a.jpg","time":"2016-07-25T17:00:27.454Z","width":null,"height":null,"description":null,"tags":[]}]
 
