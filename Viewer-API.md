@@ -1,5 +1,3 @@
-#Viewer API#
-
 The growapp user interface consists of a map viewer and optionally a splash or loader screen and map toolbar.
 
 ##Splash or loader screen##
