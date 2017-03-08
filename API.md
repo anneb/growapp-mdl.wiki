@@ -48,7 +48,7 @@ Returns a photo or animation indicated by 'filename'. Filenames can be obtained 
 
 ###example###
 https://phenology.geodan.nl/uploads/fd55236bc1d9f8ab13d53204fa908dd4.gif
-See also /uploads/medium/filename and /uploads/small/filename
+See also /uploads/[small/medium]/filename
 
 ***
 ##/uploads/[small|medium]/filename##
