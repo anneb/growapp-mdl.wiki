@@ -117,6 +117,8 @@ Every array member has the following attributes:
 **tagtext**: language specific description for the tag  
 **active**: if true, the tag can be used for new photos, otherwise for display only 
 
+The tag list allows people to tag photos with language independent tags. If, for example, a photo is tagged with tagid 2, it will be displayed in English as tagged 'spring' and in Dutch as tagged 'lente'  
+
 ###examples###
 Get list of all tags in English https://phenology.geodan.nl/photoserver/taglist?langcode=en  
 response:  
