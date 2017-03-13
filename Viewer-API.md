@@ -18,7 +18,7 @@ URL: index2.html
 This page shows only the map. This page could be embedded into another page and responds to changing URL fragment identifiers, see below
 
 ##URL Fragment identifiers##
-Pages 'main.html' and 'index.html' respond to changing URL fragment identifiers. The fragment identifier is the part at the end of the URL and starts with '#'. The following fragment identifiers are supported:  
+Pages 'main.html' and 'index2.html' respond to changing URL fragment identifiers. The fragment identifier is the part at the end of the URL and starts with '#'. The following fragment identifiers are supported:  
 **#hashtags=%23hashtag1,%23hashtag2**  
 Filters photo locations where at least one of the photo's contains at least one of the hashtags in the user descriptions  
 **#hashtags=**  
