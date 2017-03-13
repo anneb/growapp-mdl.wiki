@@ -98,3 +98,29 @@ response:
 {"id":194,"accuracy":3,"filename":"afa8faafacb73ddb9197c0ee70aac7ec.jpg","time":"2016-07-25T17:00:26.451Z","width":1080,"height":1920,"description":null,"tags":[]}, 
 {"id":195,"accuracy":3,"filename":"d9671440de0597e038a2c36dac3d0f6a.jpg","time":"2016-07-25T17:00:27.454Z","width":null,"height":null,"description":null,"tags":[]}]
 
+
+##/taglist##
+HTTP request
+
+###Request Type###
+http GET
+
+###Query Parameters:###
+**langcode** (required)  
+two letter language code to use the tag names
+
+###Response###
+JSON array of tags
+
+Every array member has the following attributes:  
+**tagid**: unique tag number  
+**tagtext**: language specific description for the tag  
+**active**: if true, the tag can be used for new photos, otherwise for display only 
+
+###examples###
+Get list of all tags in English https://phenology.geodan.nl/photoserver/taglist?langcode=en  
+response:  
+[{"tagid":5,"tagtext":"tree circumference","active":true},{"tagid":1,"tagtext":"spring","active":false},{"tagid":2,"tagtext":"summer","active":false},{"tagid":3,"tagtext":"autumn","active":false},{"tagid":4,"tagtext":"winter","active":false}]  
+Get list of all tags in Dutch https://phenology.geodan.nl/photoserver/taglist?langcode=nl  
+response:  
+[{"tagid":5,"tagtext":"boomomtrek","active":true},{"tagid":1,"tagtext":"lente","active":false},{"tagid":2,"tagtext":"zomer","active":false},{"tagid":3,"tagtext":"herfst","active":false},{"tagid":4,"tagtext":"winter","active":false}]
