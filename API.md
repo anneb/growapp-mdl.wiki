@@ -87,8 +87,8 @@ Every array member has the following attributes:
 **width**: width of the full resolution photo in pixels  
 **height**: height of the full resolution photo in pixels  
 **description**: text, user defined description for the photo  
-**tags**: array of key value pairs. keys can be numeric. Keys and their purpose are defined on the server, see /taglist
-**lon**: the longitude of the photo location
+**tags**: array of key value pairs. keys can be numeric. Keys and their purpose are defined on the server, see /taglist  
+**lon**: the longitude of the photo location  
 **lat**: the latitude of the photo location
 
 ### examples
