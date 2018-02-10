@@ -92,14 +92,31 @@ Every array member has the following attributes:
 **lat**: the latitude of the photo location
 
 ### examples
-Get photoset for photo, POST photoid=192 to https://phenology.geodan.nl/photoserver/getphotoset  
-response:
-[{"id":191,"accuracy":5,"filename":"fd55236bc1d9f8ab13d53204fa908dd4.jpg","time":"2016-07-25T07:20:20.864Z","width":1080,"height":1920,"description":null,"tags":[]},  
-{"id":192,"accuracy":3,"filename":"8f679de20353db0dc7837296e82c0cd2.jpg","time":"2016-07-25T07:21:38.089Z","width":1080,"height":1920,"description":null,"tags":[]},  
-{"id":193,"accuracy":4,"filename":"858dda538b00bda8284cb6c57e2b03d5.jpg","time":"2016-07-25T07:22:01.550Z","width":1080,"height":1920,"description":null,"tags":[]},  
-{"id":194,"accuracy":3,"filename":"afa8faafacb73ddb9197c0ee70aac7ec.jpg","time":"2016-07-25T17:00:26.451Z","width":1080,"height":1920,"description":null,"tags":[]}, 
-{"id":195,"accuracy":3,"filename":"d9671440de0597e038a2c36dac3d0f6a.jpg","time":"2016-07-25T17:00:27.454Z","width":null,"height":null,"description":null,"tags":[]}]
-
+Get photoset for photo, POST photoid=1173 to https://phenology.geodan.nl/photoserver/getphotoset  
+response:  
+[
+ {"id":1173,  
+  "accuracy":3,  
+  "filename":"1069c1510f9a9ab15398968994bf1b5f.jpg",  
+  "time":"2016-10-30T12:30:34.674Z",  
+  "width":1920,  
+  "height":1440,  
+  "description":null,  
+  "tags":[],  
+  "lon":4.9170138,  
+  "lat":52.3657044  
+ },{  
+  "id":17018,  
+  "accuracy":3,  
+  "filename":"d395a6b89fedf988a84cb309fa03a7a0.jpg",  
+  "time":"2017-07-13T12:10:31.207Z",  
+  "width":2592,  
+  "height":1944,
+  "description":"#nina ",  
+  "tags":[],
+  "lon":4.9169862,  
+  "lat":52.3657217  
+}]
 
 ## /taglist
 HTTP request
