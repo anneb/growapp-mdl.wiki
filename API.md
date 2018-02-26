@@ -118,6 +118,26 @@ response:
   "lat":52.3657217  
 }]
 
+## /creategif
+HTTP request
+
+### Request Type
+http POST
+
+### Query Parameters:
+**photoid** (required)  
+id of a photo for which to create a set of gifs (full, medium, small)
+
+### Response
+JSON array of URIs for the created gifs. The gifs are resized to the smallest photo in the set.
+
+### examples
+Create GIFs for photo or photoset, POST photoid=27 to https://phenology.geodan.nl/photoserver/creategif
+response:
+["/uploads/small/c22d786d4ddd5f68fd089eda53c8fa21.gif",
+  "/uploads/medium/c22d786d4ddd5f68fd089eda53c8fa21.gif",
+  "/uploads/c22d786d4ddd5f68fd089eda53c8fa21.gif"]
+
 ## /taglist
 HTTP request
 
